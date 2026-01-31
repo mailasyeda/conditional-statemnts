@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Conditional Statements</h1>
+  </body>
+  <script>
+    let age = 17;
+    if (age <= 18) {
+      alert("You are an adult");
+    }
+    let sunnyDay = true;
+    if (sunnyDay) {
+      console.log("Take an umbrella");
+    } else {
+      console.log("No umbrella needed");
+    }
+    let passExam = true;
+    if (!passExam) {
+      alert("You passed");
+    } else {
+      alert("You failed");
+    }
+    let age1 = 20;
+    let hasCNIC = true;
+    if (age1 && hasCNIC) {
+      console.log("You can enter");
+    }
+    let height = true;
+    let weight = false;
+    if (height || weight) {
+      console.log("You can take this ride");
+    } else if (!height) {
+      alert("You are underage");
+    }
+    let grade = 85;
+
+    if (grade >= 90) {
+      console.log("Grade A");
+    } else if ((grade = 75)) {
+      console.log("Grade C");
+    } else if (grade >= 60) {
+      console.log("Grade C");
+    }
+  </script>
+</html>
